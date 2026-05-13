@@ -1,0 +1,60 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Header</title>
+
+    <!-- Google Fonts -->
+    <link href="https://fonts.googleapis.com/css2?family=Zalando+Sans+Expanded:wght@400;600&family=Meow+Script&display=swap" rel="stylesheet">
+
+    <style>
+        body {
+            margin: 0;
+        }
+
+        .banner {
+            height: 150px;
+            background-image: url("https://images.unsplash.com/photo-1503376780353-7e6692767b70");
+            background-size: cover;
+            background-position: center;
+            position: relative;
+        }
+
+        /* Dark overlay for better text visibility */
+        .overlay {
+            position: absolute;
+            inset: 0;
+            background: rgba(0, 0, 0, 0.6);
+            display: flex;
+            flex-direction: column;
+            justify-content: center;
+            align-items: center;
+            color: white;
+            text-align: center;
+        }
+
+        h2 {
+            margin: 0;
+            letter-spacing: 3px;
+            font-size: 28px;
+            font-family: 'Zalando Sans Expanded', sans-serif;
+        }
+
+        p {
+            margin-top: 6px;
+            font-size: 18px;
+            opacity: 0.95;
+            font-family: 'Meow Script', cursive;
+        }
+    </style>
+</head>
+<body>
+
+<div class="banner">
+    <div class="overlay">
+        <h2>Big Boys Toys</h2>
+        <p>Premium | Luxury | Performance</p>
+    </div>
+</div>
+
+</body>
+</html>

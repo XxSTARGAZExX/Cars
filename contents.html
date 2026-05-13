@@ -1,0 +1,90 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Car Menu</title>
+
+    <!-- Google Fonts (same style family) -->
+    <link href="https://fonts.googleapis.com/css2?family=Zalando+Sans+Expanded:wght@400;600&family=Poppins:wght@400;500&display=swap" rel="stylesheet">
+
+    <style>
+        body {
+            margin: 0;
+            height: 100vh;
+            font-family: 'Poppins', sans-serif;
+        }
+
+        .sidebar {
+            height: 100%;
+            background-image: url("https://images.unsplash.com/photo-1493238792000-8113da705763");
+            background-size: cover;
+            background-position: center;
+            position: relative;
+        }
+
+        /* Overlay for readability */
+        .overlay {
+            position: absolute;
+            inset: 0;
+            background: rgba(0, 0, 0, 0.7);
+            padding: 20px;
+            box-sizing: border-box;
+        }
+
+        h4 {
+            margin-top: 0;
+            margin-bottom: 20px;
+            color: white;
+            letter-spacing: 2px;
+            font-family: 'Zalando Sans Expanded', sans-serif;
+        }
+
+        ul {
+            list-style: none;
+            padding: 0;
+            margin: 0;
+        }
+
+        li {
+            margin-bottom: 12px;
+        }
+
+        a {
+            display: block;
+            padding: 12px;
+            background: rgba(255, 255, 255, 0.12);
+            border-radius: 10px;
+            text-decoration: none;
+            color: white;
+            font-weight: 500;
+            backdrop-filter: blur(4px);
+            transition: transform 0.3s, background 0.3s;
+        }
+
+        a:hover {
+            background: rgba(255, 255, 255, 0.25);
+            transform: translateX(6px);
+        }
+    </style>
+</head>
+<body>
+
+<div class="sidebar">
+    <div class="overlay">
+        <h4>Cars</h4>
+        <ul>
+            <li><a href="tesla.html" target="descriptions">Tesla Model S</a></li>
+            <li><a href="bmw.html" target="descriptions">BMW M5</a></li>
+            <li><a href="audi.html" target="descriptions">Audi R8</a></li>
+            <li><a href="mercedes.html" target="descriptions">Mercedes AMG GT</a></li>
+            <li><a href="lamborghini.html" target="descriptions">Lamborghini Huracán</a></li>
+            <li><a href="ferrari.html" target="descriptions">Ferrari 488</a></li>
+            <li><a href="porsche.html" target="descriptions">Porsche 911</a></li>
+            <li><a href="mustang.html" target="descriptions">Ford Mustang</a></li>
+            <li><a href="supra.html" target="descriptions">Toyota Supra</a></li>
+            <li><a href="bugatti.html" target="descriptions">Bugatti Chiron</a></li>
+        </ul>
+    </div>
+</div>
+
+</body>
+</html>
